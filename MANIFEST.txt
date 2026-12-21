@@ -1,0 +1,40 @@
+.gitignore - Git ignore rules (venv, caches, raw CSV)
+README.md - Overview, setup, data download, run order, results, limitations
+app.py - Streamlit entry point (home page + navigation)
+data/processed/telco_clean.csv - Cleaned data (7,043 rows)
+data/processed/test.csv - Test split (1,409 rows), opened only by notebook 04
+data/processed/train.csv - Training split (5,634 rows)
+data/raw/.gitkeep - Keeps the folder; raw Kaggle CSV goes here (git-ignored)
+demo/demo_script.md - 3-minute demo script
+docs/deployment.md - Streamlit Community Cloud guide
+models/churn_pipeline.joblib - Saved pipeline: preprocessing + selected model
+models/metrics.json - Training / cross-validation results only
+models/test_metrics.json - Final one-time test results
+notebooks/01_cleaning.ipynb - Problem, data understanding, cleaning, split (executed)
+notebooks/02_eda.ipynb - EDA on training data (executed)
+notebooks/03_modeling.ipynb - Pipeline, 3 models, tuning, selection, threshold (executed)
+notebooks/04_evaluation_xai.ipynb - One-time test evaluation, error analysis, SHAP (executed)
+pages/1_Overview_Dashboard.py - Page 1: KPIs, charts, key patterns, filters
+pages/2_Customer_Prediction.py - Page 2: customer form with input checks and risk score
+pages/3_Explainability.py - Page 3: SHAP global and local explanation
+pages/4_Model_Performance.py - Page 4: model comparison, final test result, reliability warning
+reports/figures/eda_01_numeric_distributions.png - Figure from the notebooks
+reports/figures/eda_02_boxplots_by_churn.png - Figure from the notebooks
+reports/figures/eda_03_countplots.png - Figure from the notebooks
+reports/figures/eda_04_churn_rate_by_group.png - Figure from the notebooks
+reports/figures/eda_05_correlation.png - Figure from the notebooks
+reports/figures/eda_outliers.png - Figure from the notebooks
+reports/figures/eval_shap_beeswarm.png - Figure from the notebooks
+reports/figures/eval_shap_global_bar.png - Figure from the notebooks
+reports/figures/eval_shap_waterfall.png - Figure from the notebooks
+reports/figures/eval_test_overview.png - Figure from the notebooks
+reports/figures/model_01_default_vs_tuned.png - Figure from the notebooks
+reports/figures/model_02_threshold.png - Figure from the notebooks
+reports/report.md - Final report (numbers generated from the executed results)
+requirements.txt - Pinned dependencies (13 packages), Python 3.12.3
+src/__init__.py - Makes src a package
+src/config.py - Paths, column lists, constants
+src/features.py - Preprocessing (scaler + one-hot) and optional n_addons feature
+src/loaders.py - Cached loading, risk tiers, SHAP helper for the app
+src/validation.py - Input checks for the prediction form
+MANIFEST.txt - This file: list of all files

@@ -1,0 +1,14 @@
+# Python 3.12.3 (pinned from pip freeze of the environment that trained the model; keep these versions)
+ipykernel==7.4.0
+joblib==1.6.0
+matplotlib==3.11.2
+nbconvert==7.18.0
+nbformat==5.11.1
+numpy==2.5.4
+pandas==3.0.6
+plotly==7.2.0
+scikit-learn==1.9.1
+seaborn==0.13.2
+shap==0.54.1
+streamlit==1.68.0
+xgboost==3.4.1
