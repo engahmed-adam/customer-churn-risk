@@ -164,8 +164,8 @@ Billing columns overlap with the service columns and tenure, so read them togeth
 
 ### Installation
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/engahmed-adam/customer-churn-risk.git
+cd customer-churn-risk
 
 python -m venv .venv
 source .venv/bin/activate      # Windows: .venv\Scripts\activate
